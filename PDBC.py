@@ -9,8 +9,6 @@ database="mydb",
 password="Vasu@5351"
 )
 
-print(dbC)
-
 
 tableCreationQuery="""
 create table if not exists employees(
